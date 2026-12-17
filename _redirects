@@ -1,2 +1,2 @@
-# Netlify: route clean page URLs through the single-page app.
-/*    /index.html   200
+/admin    /admin.html   200
+/*        /index.html   200

@@ -1,25 +1,7 @@
-HOMEFIX RENOVATIONS SITE — DEPLOYMENT NOTES
+HOMEFIX RENOVATIONS WEBSITE + SUPABASE BACKEND
 
-1. Upload index.html, favicon.svg, apple-touch-icon.png, og-homefix.png, sitemap.xml and robots.txt to the same public web root.
-2. The _redirects file provides clean-URL fallback routing for Netlify. On another host, configure /services, /projects, /how-we-work, /from-abroad, /about, /estimator and /contact to serve index.html while preserving the requested URL.
-3. Replace YOUR-DOMAIN-HERE in sitemap.xml and robots.txt with the final HTTPS domain. The page updates canonical and Open Graph image URLs from the live origin at runtime; for social crawlers that do not execute JavaScript, set the static canonical and og:image/twitter:image URLs in index.html to absolute URLs on that domain before launch.
-4. Set verified opening hours and social profile URLs in the LocalBusiness JSON-LD. They are currently empty because the source did not provide them.
-5. Set NCA_REGISTRATION_NUMBER in index.html when the registration number is confirmed. The trust badge row stays hidden until then.
-6. Add the official business email to the contact panel/footer when supplied. No placeholder email is displayed.
-7. Replace the three clearly marked testimonial placeholders with genuine client comments and permission-approved names, locations and project types.
-8. The Nairobi geo point is a city-centre reference, not a verified business-office coordinate. Replace it with the office coordinates if you want the schema to identify the exact premises.
+Upload the contents of this folder to the public web root. Keep index.html, admin.html, homefix-config.js, image/icon assets and _redirects together. The /admin rewrite is configured for Netlify. Other hosts need an equivalent rewrite from /admin to /admin.html and the SPA routes to /index.html.
 
-Estimator improvements in this release:
-- Budget-first workflow with an affordable-scope action that defers selected optional upgrades.
-- Retain-existing options for suitable existing fixtures and finishes.
-- Phased renovation guidance (essential, functional, finishes, optional extras).
-- Indicative 40/30/25/5 payment planner.
-- Save estimate locally in the visitor's browser, share a summary, and print / save as PDF.
-- WhatsApp enquiry includes the client's available budget.
+IMPORTANT: This package is prepared but not yet connected to a live Supabase project. Follow SETUP-GUIDE.md before launch: configure the public Supabase URL/anon key and Turnstile site key in homefix-config.js; run supabase/migration.sql; create the admin auth user; configure Edge Function secrets for Supabase service role, Turnstile and Resend; deploy create-lead; verify a Resend sending domain; then test both forms and the /admin screen.
 
-Pricing note: all estimator rates remain indicative figures embedded in the website source. Review and update them against current supplier quotations, labour costs, VAT treatment and actual project experience before relying on them for commercial quotations. The estimator does not replace a site inspection or a measured bill of quantities.
-
-9. ESTIMATOR MATERIAL CATALOGUE
-The estimator now shows a room-specific visual material selector for bathrooms, kitchens and bedrooms/living rooms. It includes Kenyan-market material types such as ceramic and porcelain tiles, granite and quartz worktops, melamine/MDF/plywood cabinetry, stainless-steel sinks, sanitaryware, gypsum/PVC ceilings and common paint finishes. Selected specifications are included in the itemised estimate and WhatsApp enquiry. Kitchen users can also enter cabinet-run, worktop and splashback lengths separately.
-
-Important pricing note: the catalogue selections currently specify the materials but do not yet trigger separate supplier-verified rates for each material type. The Good/Better/Best estimator allowances remain preliminary. Before relying on the figures commercially, Homefix should replace/confirm the estimator rate table against current supplier quotations and labour rates, and then configure material-specific rates.
+Never place Supabase service-role keys or Resend API keys in homefix-config.js or any public website file. The SQL migration imports the existing estimator rates and does not create sample leads.
