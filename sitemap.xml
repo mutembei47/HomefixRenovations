@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Replace YOUR-DOMAIN-HERE with the production domain before submitting this sitemap. -->
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url><loc>https://YOUR-DOMAIN-HERE/</loc></url>
+  <url><loc>https://YOUR-DOMAIN-HERE/services</loc></url>
+  <url><loc>https://YOUR-DOMAIN-HERE/projects</loc></url>
+  <url><loc>https://YOUR-DOMAIN-HERE/how-we-work</loc></url>
+  <url><loc>https://YOUR-DOMAIN-HERE/from-abroad</loc></url>
+  <url><loc>https://YOUR-DOMAIN-HERE/about</loc></url>
+  <url><loc>https://YOUR-DOMAIN-HERE/estimator</loc></url>
+  <url><loc>https://YOUR-DOMAIN-HERE/contact</loc></url>
+</urlset>

@@ -1,0 +1,10 @@
+HOMEFIX RENOVATIONS SITE — DEPLOYMENT NOTES
+
+1. Upload index.html, favicon.svg, apple-touch-icon.png, og-homefix.png, sitemap.xml and robots.txt to the same public web root.
+2. The _redirects file provides clean-URL fallback routing for Netlify. On another host, configure /services, /projects, /how-we-work, /from-abroad, /about, /estimator and /contact to serve index.html while preserving the requested URL.
+3. Replace YOUR-DOMAIN-HERE in sitemap.xml and robots.txt with the final HTTPS domain. The page updates canonical and Open Graph image URLs from the live origin at runtime; for social crawlers that do not execute JavaScript, set the static canonical and og:image/twitter:image URLs in index.html to absolute URLs on that domain before launch.
+4. Set verified opening hours and social profile URLs in the LocalBusiness JSON-LD. They are currently empty because the source did not provide them.
+5. Set NCA_REGISTRATION_NUMBER in index.html when the registration number is confirmed. The trust badge row stays hidden until then.
+6. Add the official business email to the contact panel/footer when supplied. No placeholder email is displayed.
+7. Replace the three clearly marked testimonial placeholders with genuine client comments and permission-approved names, locations and project types.
+8. The Nairobi geo point is a city-centre reference, not a verified business-office coordinate. Replace it with the office coordinates if you want the schema to identify the exact premises.
