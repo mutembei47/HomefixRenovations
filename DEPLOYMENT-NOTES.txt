@@ -18,3 +18,8 @@ Estimator improvements in this release:
 - WhatsApp enquiry includes the client's available budget.
 
 Pricing note: all estimator rates remain indicative figures embedded in the website source. Review and update them against current supplier quotations, labour costs, VAT treatment and actual project experience before relying on them for commercial quotations. The estimator does not replace a site inspection or a measured bill of quantities.
+
+9. ESTIMATOR MATERIAL CATALOGUE
+The estimator now shows a room-specific visual material selector for bathrooms, kitchens and bedrooms/living rooms. It includes Kenyan-market material types such as ceramic and porcelain tiles, granite and quartz worktops, melamine/MDF/plywood cabinetry, stainless-steel sinks, sanitaryware, gypsum/PVC ceilings and common paint finishes. Selected specifications are included in the itemised estimate and WhatsApp enquiry. Kitchen users can also enter cabinet-run, worktop and splashback lengths separately.
+
+Important pricing note: the catalogue selections currently specify the materials but do not yet trigger separate supplier-verified rates for each material type. The Good/Better/Best estimator allowances remain preliminary. Before relying on the figures commercially, Homefix should replace/confirm the estimator rate table against current supplier quotations and labour rates, and then configure material-specific rates.
