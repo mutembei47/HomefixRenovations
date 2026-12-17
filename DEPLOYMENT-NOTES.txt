@@ -8,3 +8,13 @@ HOMEFIX RENOVATIONS SITE — DEPLOYMENT NOTES
 6. Add the official business email to the contact panel/footer when supplied. No placeholder email is displayed.
 7. Replace the three clearly marked testimonial placeholders with genuine client comments and permission-approved names, locations and project types.
 8. The Nairobi geo point is a city-centre reference, not a verified business-office coordinate. Replace it with the office coordinates if you want the schema to identify the exact premises.
+
+Estimator improvements in this release:
+- Budget-first workflow with an affordable-scope action that defers selected optional upgrades.
+- Retain-existing options for suitable existing fixtures and finishes.
+- Phased renovation guidance (essential, functional, finishes, optional extras).
+- Indicative 40/30/25/5 payment planner.
+- Save estimate locally in the visitor's browser, share a summary, and print / save as PDF.
+- WhatsApp enquiry includes the client's available budget.
+
+Pricing note: all estimator rates remain indicative figures embedded in the website source. Review and update them against current supplier quotations, labour costs, VAT treatment and actual project experience before relying on them for commercial quotations. The estimator does not replace a site inspection or a measured bill of quantities.
